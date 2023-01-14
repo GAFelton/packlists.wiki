@@ -34,4 +34,5 @@ Data architecture very important at this stage. Try to future-proof where possib
 * New functionality: Checklist mode
 * New functionality: Import/Export from Excel/CSV(?)
 * External API (api keys)
+* Containerization?
 * etc.
